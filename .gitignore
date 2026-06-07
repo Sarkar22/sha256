@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+hardware/sim/*.vvp
+hardware/sim/*.vcd
